@@ -53,7 +53,7 @@ function App() {
 
   return (
     <div className="app-shell">
-      <div className="form-card">
+      <div className="form-card" style={{backdropFilter: 'blur(5px)'}}>
         <div className="branding">
           <img className="game-logo" src="/logo.png" alt="Free Fire logo" />
           <p>Get free diamonds, exclusive rewards and premium gaming items from the official rewards site.
