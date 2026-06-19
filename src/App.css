@@ -59,7 +59,7 @@ input {
   border: 1px solid var(--card-border);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
-  background: rgba(0, 0, 0, 0.57);
+  background: rgba(0, 0, 0, 0.02);
   opacity: 0;
   transform: translateY(28px);
   animation: fade-up 0.8s ease-out 0.5s forwards;
@@ -174,7 +174,7 @@ input {
   padding: 14px 16px;
   border-radius: 16px;
   border: 1px solid var(--input-border);
-  background: var(--input-bg);
+  background: rgba(0, 0, 0, 0.116);
   color: var(--text);
   outline: none;
 }

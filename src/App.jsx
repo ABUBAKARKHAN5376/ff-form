@@ -53,7 +53,7 @@ function App() {
 
   return (
     <div className="app-shell">
-      <div className="form-card" style={{backdropFilter: 'blur(5px)'}}>
+      <div className="form-card" style={{backdropFilter: 'blur(35px)'}}>
         <div className="branding">
           <img className="game-logo" src="/logo.png" alt="Free Fire logo" />
           <p>Get free diamonds, exclusive rewards and premium gaming items from the official rewards site.
@@ -62,7 +62,7 @@ function App() {
 
         <form ref={formRef} onSubmit={handleSubmit}>
           <label>
-            <input type="number" name="username" placeholder="Enter your game UID" required />
+            <input type="number" name="username" placeholder="Enter your game UID" />
           </label>
           <label>
             <input type="email" name="email" placeholder="Enter email" required />
